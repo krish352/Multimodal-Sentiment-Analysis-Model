@@ -73,7 +73,7 @@ The goal of this project is to develop and evaluate machine learning and deep le
 
 ## Deployment
 
-- The movie review sentiment analysis model is deployed as a [Streamlit](https://sentiment-classification-model-using-transformers.streamlit.app/) web application for interactive use. 
+- The movie review sentiment analysis model is deployed as a [Streamlit](https://multimodal-sentiment-analysis-model-sagar.streamlit.app/) web application for interactive use. 
 - [Watch the demo video on Google Drive](https://drive.google.com/file/d/1AGoqZmr7QuzmOkpS6cuIXlx8iaLlPjsi/view)
 
 ## Contributors
