@@ -78,5 +78,5 @@ The goal of this project is to develop and evaluate machine learning and deep le
 
 ## Contributors
 
-- [Harshit Anand](https://www.linkedin.com/in/harshit-anand-a33172284)  
+- [Kshitiz Sagar](www.linkedin.com/in/kshitiz-sagar-a6236a378)  
 
